@@ -1,3 +1,7 @@
-"Item","Link"
-"3D printer","https://bambulab.com/en-us/a1-mini"
-"Filament","https://us.store.bambulab.com/products/pla-matte"
+Item,Qty,Link,Price (USD)
+PLA filament (Bambu PLA Matte),1 spool,https://us.store.bambulab.com/products/pla-matte,~20
+4 x 2 mm N52 neodymium disc magnets (250 pack),1,https://totalelement.com/products/4mm-x-2mm-neodymium-rare-earth-permanent-disc-magnets-n52-250-pack,24.99
+Acrylic paint set with brushes (24 colors),1,https://www.walmart.com/ip/seort/5051001000,~21
+3M Wetordry sandpaper assorted grit,1,https://www.acehardware.com/departments/paint-and-supplies/painting-tools-and-supplies/sandpaper/12502,7.59
+Loctite Super Glue Gel Control (optional),1,https://www.acehardware.com/p/1024413,4.99
+3D printer (tool) - Bambu Lab A1 mini,1,https://bambulab.com/en-us/a1-mini,tool
