@@ -17,6 +17,10 @@ I built this to practice two things: designing parts around paint (every color i
 
 Tool used: Bambu Lab A1 mini ([link](https://bambulab.com/en-us/a1-mini)). Most of the paint, magnets and sandpaper are left over after one build. The BOM is also in [`BOM.CSV`](BOM.CSV).
 
+## 3D model
+
+<img width="450" alt="BMO CAD model" src="https://cdn.hackclub.com/019dd19c-fef1-7b4b-9400-36fe88db9133/Screenshot%202026-04-27%20at%205.35.35%E2%80%AFPM.png" />
+
 ## Files
 
 - `CAD/step/` - STEP file for every part
